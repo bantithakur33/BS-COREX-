@@ -1,0 +1,4237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-7710672723181969">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>BS COREX</title>
+
+<!-- GOOGLE ADS -->
+
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7710672723181969"
+crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<style>
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#dff5df;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow-y:auto;
+}
+
+.phone{
+width:100vw;
+height:100vh;
+background:white;
+
+overflow-y:auto;
+position:relative;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+
+.header{
+    background:#1b5e20;
+    color:white;
+    padding:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.logo{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:32px;
+    font-weight:800;
+    letter-spacing:-1px;
+    display:flex;
+    align-items:center;
+}
+
+.header-right{
+    position:absolute;
+    right:15px;
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo-bs{
+    color:#fff;
+    font-weight:900;
+}
+
+.logo-core{
+    color:#fff;
+    font-weight:400;
+    margin-left:4px;
+}
+
+.logo-x{
+    color:#ff4d6d;
+    font-weight:900;
+}
+
+.header-right{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.chat-icon{
+width:32px;
+height:32px;
+cursor:pointer;
+}
+
+.menu-btn{
+background:white;
+color:black;
+padding:8px 15px;
+border-radius:20px;
+cursor:pointer;
+font-weight:bold;
+}
+
+.content{
+padding:0;
+overflow:auto;
+height:calc(100vh - 120px);
+}
+.page{
+display:none;
+}
+
+.active{
+display:block;
+}
+
+.upload{
+border:2px dashed #4CAF50;
+padding:15px;
+border-radius:15px;
+margin-top:20px;
+}
+
+.upload button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:10px;
+margin-bottom:10px;
+cursor:pointer;
+}
+
+.add-btn{
+background:#2e7d32;
+color:white;
+}
+
+.save-btn{
+background:black;
+color:white;
+}
+
+textarea{
+width:100%;
+height:80px;
+border:1px solid #ccc;
+border-radius:10px;
+padding:10px;
+margin-bottom:10px;
+}
+
+.post{
+margin-top:15px;
+border:1px solid #ddd;
+border-radius:15px;
+overflow:hidden;
+background:white;
+}
+
+.post-top{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px;
+}
+
+.user{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.user img{
+width:45px;
+height:45px;
+border-radius:50%;
+border:2px solid #4CAF50;
+}
+
+.follow-btn{
+padding:6px 12px;
+border:none;
+background:#4CAF50;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.post-image{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.post p{
+padding:10px;
+}
+
+.date{
+padding:0 10px 10px;
+font-size:12px;
+color:gray;
+}
+
+.actions{
+display:flex;
+gap:10px;
+padding:10px;
+}
+
+.actions button{
+flex:1;
+padding:10px;
+border:none;
+border-radius:10px;
+background:#4CAF50;
+color:white;
+cursor:pointer;
+}
+
+.delete-btn{
+background:red !important;
+}
+
+.comment-box{
+padding:10px;
+}
+
+.comment-box input{
+width:100%;
+padding:10px;
+border-radius:10px;
+border:1px solid #ccc;
+margin-bottom:10px;
+}
+
+.comment-box button{
+padding:10px;
+border:none;
+background:#4CAF50;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.single-comment{
+background:#f1f1f1;
+padding:8px;
+margin-top:5px;
+border-radius:10px;
+}
+
+.bottom{
+position:absolute;
+bottom:0;
+width:100%;
+background:white;
+border-top:1px solid #ccc;
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:10px;
+}
+
+.bottom button{
+background:none;
+border:none;
+font-size:16px;
+cursor:pointer;
+font-weight:bold;
+}
+.profile-cover{
+height:180px;
+background:linear-gradient(135deg,#0095F6,#4CAF50);
+border-radius:0 0 25px 25px;
+background-size:cover;
+background-position:center;
+cursor:pointer;
+}
+
+.profile-header{
+text-align:center;
+margin-top:-60px;
+padding:15px;
+}
+
+.profile-big-pic{
+width:120px;
+height:120px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+background:white;
+}
+
+.dashboard-box{
+background:#f5f5f5;
+padding:15px;
+border-radius:15px;
+margin-top:15px;
+}
+
+
+
+.menu-page{
+position:absolute;
+top:0;
+right:-100%;
+width:100%;
+height:100%;
+background:white;
+z-index:999;
+transition:0.4s;
+padding:20px;
+overflow:auto;
+}
+
+.profile-photo{
+width:120px;
+height:120px;
+border-radius:50%;
+display:block;
+margin:auto;
+border:4px solid #4CAF50;
+object-fit:cover;
+}
+
+.logout-btn{
+background:red !important;
+}
+
+.profile-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:2px;
+margin-top:10px;
+}
+
+.profile-grid img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+}
+
+
+</style>
+
+</head>
+
+<body>
+<input
+type="file"
+id="storyFile"
+accept="image/*,video/*"
+style="display:none"
+onchange="uploadStory(this.files[0])">
+<!-- SPLASH SCREEN -->
+<div id="splash">
+
+    <img src="logo.png" id="splashLogo">
+
+    <div class="loading">
+        <span>L</span>
+        <span>O</span>
+        <span>A</span>
+        <span>D</span>
+        <span>I</span>
+        <span>N</span>
+        <span>G</span>
+    </div>
+
+    <p id="networkStatus">Connecting...</p>
+
+</div>
+
+<!-- LOGIN -->
+
+<div class="login" id="login">
+
+<div class="login-box">
+
+<h2>Login</h2>
+
+<input
+type="text"
+id="name"
+placeholder="Enter Name">
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email">
+
+<button onclick="sendOTP(event)">
+Send OTP
+</button>
+
+<input
+type="text"
+id="otp"
+placeholder="Enter OTP">
+
+<button onclick="loginUser()">
+Login
+</button>
+
+<button onclick="skipLogin()">
+👀 Continue as Guest
+</button>
+
+<div id="msg"></div>
+
+</div>
+
+</div>
+
+<div class="phone">
+
+<!-- HEADER -->
+
+<div class="header">
+
+<div class="logo">
+    <span class="logo-bs">BS</span>
+    <span class="logo-core">Core</span><span class="logo-x">X</span>
+</div>
+
+<div class="header-right">
+<div
+onclick="openNotifications()"
+style="
+font-size:24px;
+cursor:pointer;
+position:relative;
+">
+
+🔔
+
+<span
+id="notiCount"
+style="
+position:absolute;
+top:-8px;
+right:-8px;
+background:red;
+color:white;
+border-radius:50%;
+font-size:12px;
+padding:2px 6px;
+">
+
+0
+
+</span>
+
+</div>
+
+<img
+src="https://i.postimg.cc/bJPSrZz1/159738-photos-speech-chat-icon-free-hd-image.png"
+class="chat-icon"
+onclick="openChatPage()">
+
+<div
+class="menu-btn"
+style="display:none;">
+</div>
+
+</div>
+
+</div>
+
+<!-- CONTENT -->
+
+<div class="content">
+
+<!-- HOME PAGE -->
+<div id="createPage" class="page">
+
+<!-- REEL UPLOAD PAGE -->
+
+
+<div id="reelUploadPage"
+class="page"
+style="padding:15px; display:none;">
+
+<h2 style="margin-bottom:15px;">
+🎬 Upload Reel
+</h2>
+
+<video
+id="reelPreview"
+controls
+style="
+width:100%;
+height:300px;
+border-radius:15px;
+background:black;
+object-fit:cover;
+margin-bottom:15px;
+display:none;
+">
+</video>
+
+<textarea
+id="reelDescription"
+placeholder="Write reel description..."
+style="
+width:100%;
+height:100px;
+padding:12px;
+border-radius:15px;
+border:1px solid #ccc;
+margin-bottom:15px;
+">
+</textarea>
+
+<button
+onclick="uploadReel()"
+style="
+width:100%;
+padding:16px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+font-size:18px;
+">
+
+⬆ Upload Reel
+
+</button>
+<button
+onclick="cancelReelPreview()"
+style="
+width:100%;
+padding:16px;
+border:none;
+border-radius:15px;
+background:red;
+color:white;
+font-size:18px;
+margin-top:10px;
+">
+
+❌ Cancel
+
+</button>
+
+</div>
+<div id="postPreviewPage"
+style="padding:15px; display:none;">
+
+<h2 style="margin-bottom:15px;">
+📸 Upload Post
+</h2>
+
+<img
+id="postPreview"
+style="
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:15px;
+display:none;
+margin-bottom:15px;
+">
+
+<textarea
+id="postDescription"
+placeholder="Write description..."
+style="
+width:100%;
+height:100px;
+padding:12px;
+border-radius:15px;
+border:1px solid #ccc;
+margin-bottom:15px;
+"></textarea>
+
+<button
+onclick="savePostFromPreview()"
+style="
+width:100%;
+padding:15px;
+background:#4CAF50;
+color:white;
+border:none;
+border-radius:15px;
+font-size:18px;
+margin-bottom:10px;
+">
+
+⬆ Upload
+
+</button>
+
+<div id="uploadProgress" class="upload-progress" style="display:none;">
+
+    <video
+        id="uploadVideoPreview"
+        controls
+        style="
+        width:100%;
+        max-height:220px;
+        border-radius:12px;
+        display:none;
+        margin-top:15px;
+        ">
+    </video>
+
+    <b id="uploadStatus">
+        Preparing...
+    </b>
+
+    <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+    </div>
+
+    <p id="uploadStep">
+        Preparing file...
+    </p>
+
+</div>
+<button
+onclick="cancelPostPreview()"
+style="
+width:100%;
+padding:15px;
+background:red;
+color:white;
+border:none;
+border-radius:15px;
+font-size:18px;
+">
+
+❌ Cancel
+
+</button>
+
+</div>
+<h2 style="margin-bottom:20px;">
+Create
+</h2>
+
+<button
+onclick="openPostPage()"
+style="
+width:100%;
+padding:18px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:#4CAF50;
+color:white;
+margin-bottom:15px;
+">
+
+📸 Post
+
+</button>
+
+<button
+onclick="openReelPage()"
+style="
+width:100%;
+padding:20px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+margin-bottom:15px;
+">
+
+🎬 Reel
+
+</button>
+
+<button
+onclick="openTextPage()"
+style="
+width:100%;
+padding:18px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:#2196F3;
+color:white;
+">
+
+✍ Text
+
+</button>
+
+</div>
+
+
+<div id="homePage" class="page active">
+
+<div id="postUploadPage" style="display:none;">
+<div class="upload">
+
+<input
+type="file"
+id="fileInput"
+accept="image/*,video/*"
+hidden>
+
+<button
+class="add-btn"
+onclick="chooseImage()"
+
++ Add Image
+
+</button>
+
+<textarea
+id="description"
+placeholder="Write something..."></textarea>
+<button
+id="postUploadBtn"
+class="save-btn"
+onclick="savePost()">
+
+Upload
+
+</button>
+
+</div>
+
+</div>
+<h2
+id="latestText"
+style="margin-top:20px;">
+
+Latest Upload
+
+</h2>
+
+
+<div id="storyBar">
+
+<div class="storyItem"
+onclick="document.getElementById('storyFile').click()">
+
+<div class="storyRing">
+
+<img id="myStoryProfile" src="">
+
+</div>
+
+<div class="storyName">
+Your Story
+</div>
+
+</div>
+
+</div>
+<div id="frontOutput"></div>
+
+</div>
+
+<!-- MY POSTS -->
+
+<div id="myPage" class="page">
+
+<h2>📸 My Uploads</h2>
+
+<div id="myPosts"></div>
+
+</div>
+
+<!-- DASHBOARD -->
+
+
+<div id="dashboardPage" class="page">
+
+<div
+class="profile-cover"
+id="profileCover"
+onclick="document.getElementById('coverInput').click()">
+</div>
+
+
+
+
+<input
+type="file"
+id="coverInput"
+accept="image/*"
+hidden
+onchange="changeCover(event)">
+
+<div class="profile-header"
+onclick="openMenu()"> 
+
+<img
+id="profilePagePic"
+class="profile-big-pic"
+src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+
+
+<h2 id="profilePageName">
+Admin
+<span id="profilePageTick">🔵✓</span>
+</h2>
+
+<p id="profilePageUsername">
+@admin
+</p>
+</div>
+
+<!-- Stats -->
+<div style="
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:10px;
+text-align:center;
+">
+    <div>
+        <b id="postCount">2</b><br>
+        Posts
+    </div>
+
+<div onclick="openFollowersPage()" style="cursor:pointer;">
+    <b id="profileFollowers">8</b><br>
+    Followers
+</div>
+
+<div onclick="openFollowingPage()" style="cursor:pointer;">
+    <b id="followingCount">6</b><br>
+    Following
+</div>
+</div>
+
+<!-- Bio -->
+<p id="userBio" style="margin-top:15px;">
+💬 Welcome to Social Chat
+</p>
+
+<p id="userLocation">
+🌍 India
+</p>
+
+<div style="
+display:flex;
+gap:10px;
+margin-top:15px;
+padding:0 15px;
+">
+
+<button
+onclick="openMenu()"
+style="
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#efefef;
+font-weight:bold;
+">
+Edit Profile
+</button>
+
+<button
+onclick="openShareProfile()"
+style="
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#efefef;
+font-weight:bold;
+">
+Share Profile
+</button>
+
+</div>
+
+<div style="
+display:flex;
+gap:15px;
+overflow-x:auto;
+padding:15px;
+">
+
+<div class="story-circle">+</div>
+<div class="story-circle">🔥</div>
+<div class="story-circle">🎬</div>
+<div class="story-circle">📸</div>
+
+</div>
+
+<div style="
+display:flex;
+border-top:1px solid #ddd;
+margin-top:10px;
+">
+
+<button style="flex:1;padding:15px;border:none;background:white;">
+📷
+</button>
+
+<button style="flex:1;padding:15px;border:none;background:white;">
+🎬
+</button>
+
+<button style="flex:1;padding:15px;border:none;background:white;">
+🏷
+</button>
+
+</div>
+
+<div id="profileGrid"  class="profile-grid"></div>
+<div class="dashboard-box">
+
+
+
+<h3 style="padding:15px 15px 5px;">
+Posts
+</h3>
+
+
+
+
+
+<div id="profileGrid2" class="profile-grid"></div>
+
+
+</div>
+
+</div>
+
+
+
+<!-- COMMENTS PAGE -->
+
+<div id="commentsPage" class="page">
+
+<h2>💬 All Comments</h2>
+
+<div id="allComments"></div>
+
+<br>
+
+<button onclick="backDashboard()">
+⬅ Back Dashboard
+</button>
+
+</div>
+<div id="followersPage" class="page">
+
+<h2 style="padding:15px;">
+👥 Followers
+</h2>
+
+<div id="followersList"></div>
+
+<br>
+
+<button
+onclick="backToDashboard()"
+style="
+width:100%;
+padding:15px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+">
+
+⬅ Back
+
+</button>
+
+</div>
+<div id="invitedPeoplePage" class="page">
+
+<h2>📨 Invited People</h2>
+
+<div id="invitedPeopleList"></div>
+
+<br>
+
+<button onclick="backDashboardFromInvites()">
+
+⬅ Back Dashboard
+
+</button>
+
+</div>
+
+
+
+<!-- NOTIFICATION PAGE -->
+
+<div id="notificationPage" class="page">
+
+<h2 style="padding:15px;">
+🔔 Notifications
+</h2>
+
+<div id="notificationList"></div>
+
+</div>
+<div id="searchPage" class="page">
+
+<h2 style="padding:15px;">
+🔍 Search Users
+</h2>
+
+<input
+type="text"
+id="searchUser"
+placeholder="Search user..."
+onkeyup="searchUsers()"
+style="
+width:95%;
+margin:10px;
+padding:15px;
+border-radius:15px;
+border:1px solid #ccc;
+font-size:18px;
+">
+
+<div id="searchResults"></div>
+
+</div>
+<div id="userProfilePage" class="page">
+
+<div style="padding:15px;">
+
+<button
+onclick="openSearchPage()"
+style="
+padding:10px 15px;
+border:none;
+border-radius:10px;
+background:black;
+color:white;
+">
+
+⬅ Back
+
+</button>
+
+<div style="text-align:center;margin-top:20px;">
+
+<img
+id="viewProfilePic"
+src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+style="
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+">
+
+<h2 id="viewProfileName">
+User
+</h2>
+
+<p id="viewProfileEmail">
+email
+</p>
+
+</div>
+<div style="display:flex;gap:10px;margin-top:15px;">
+
+<button
+id="profileFollowBtn"
+onclick="toggleFollowProfile()"
+style="
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#4CAF50;
+color:white;
+font-weight:bold;
+">
+Follow
+</button>
+
+<button
+style="
+flex:1;
+padding:12px;
+border:none;
+border-radius:10px;
+background:#efefef;
+font-weight:bold;
+">
+Share Profile
+</button>
+
+</div>
+
+<div id="viewProfilePosts"></div>
+
+</div>
+
+</div>
+<!-- SHARE PROFILE PAGE -->
+<div id="shareProfilePage" class="page">
+
+    <div style="
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    background:#1b5e20;
+    color:white;">
+
+        <h2>Share Profile</h2>
+
+        <button
+        onclick="sendProfileToSelected()"
+        style="
+        background:white;
+        color:black;
+        border:none;
+        padding:8px 18px;
+        border-radius:20px;
+        font-weight:bold;">
+        ✓ Done
+        </button>
+
+    </div>
+
+    <div id="shareUsersList"></div>
+
+</div>
+
+<!-- CHAT PAGE -->
+
+<div id="chatPage" class="page">
+
+<h2 style="padding:15px;">💬 Chat </h2>
+
+<div id="chatUsers"></div>
+
+</div>
+
+<div id="chatWindow" class="page">
+
+<div style="
+display:flex;
+align-items:center;
+padding:10px;
+background:#1b5e20;
+color:white;
+">
+
+<button
+onclick="backToUsers()"
+style="
+background:none;
+border:none;
+color:white;
+font-size:22px;
+margin-right:10px;
+">
+⬅
+</button>
+
+<img
+id="chatProfile"
+src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+style="
+width:45px;
+height:45px;
+border-radius:50%;
+margin-right:10px;
+">
+
+<h3 id="chatUserName">Chat</h3>
+<p id="ngStatus"
+style="
+font-size:12px;
+margin-top:3px;
+color:#ddd;
+">
+</p>
+
+</div>
+
+<div
+id="chatBox"
+style="
+height:calc(100vh - 150px);
+overflow:auto;
+padding:10px;
+background:#f5f5f5;
+">
+</div>
+
+<div class="chat-send">
+
+<input
+type="text"
+id="chatMessage"
+placeholder="Message...">
+<script>
+
+document
+.getElementById("chatMessage")
+.addEventListener("input", async ()=>{
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+await client
+.from("typing_status")
+.upsert({
+sender_email: myEmail,
+receiver_email: currentChatUser,
+typing: true
+});
+
+});
+</script>
+
+<button
+class="send-btn"
+onclick="sendMessage()">
+➤
+</button>
+
+</div>
+
+</div>
+
+<!-- BOTTOM NAVIGATION -->
+
+<div class="bottom">
+
+<button onclick="showHome()">
+🏠 
+</button>
+
+<button onclick="ShowReels()"
+style="
+background:none;
+border:none;
+">
+
+<img
+src="https://i.postimg.cc/x1K1S2n1/0bc8c5e3d6f233873e5f9f046108bb6b.jpg"
+style="
+width:30px;
+height:30px;
+object-fit:contain;
+">
+
+</button>
+
+<button
+onclick="openCreatePage()"
+style="
+width:65px;
+height:65px;
+border-radius:50%;
+background:#4CAF50;
+color:white;
+font-size:30px;
+margin-top:-35px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+border:none;
+cursor:pointer;
+">
+
+➕
+
+</button>
+
+<button onclick="openSearchPage()">
+🔍
+</button>
+
+<button onclick="openDashboardPage()">
+👤 
+</button>
+
+</div>
+
+<!-- MENU PAGE -->
+
+<div class="menu-page"
+id="menuPage">
+
+<h2
+style="
+text-align:center;
+font-size:30px;
+">
+
+My Account
+
+</h2>
+
+<br><br>
+
+<img
+id="profilePreview"
+class="profile-photo"
+src="https://cdn-icons-png.flaticon.com/512/149/149071.png">
+
+<input
+type="file"
+id="profileInput"
+hidden
+onchange="changeProfile(event)">
+
+<button
+onclick="document.getElementById('profileInput').click()"
+style="
+width:100%;
+padding:14px;
+border:none;
+border-radius:15px;
+background:#1b5e20;
+color:white;
+font-size:18px;
+margin-top:20px;
+">
+
+📷 Change Profile
+
+</button>
+
+<br><br>
+
+<h3
+id="menuUserName"
+style="
+font-size:28px;
+text-align:center;
+">
+
+Name: User
+
+<span id="profileBlueTick"></span>
+
+</h3>
+
+<p
+id="menuUserEmail"
+style="
+font-size:18px;
+text-align:center;
+margin-top:10px;
+color:gray;
+">
+
+Email: user@gmail.com
+
+</p>
+
+<input
+type="text"
+id="changeName"
+placeholder="Change Name"
+style="
+width:100%;
+padding:18px;
+font-size:20px;
+margin-top:25px;
+border-radius:15px;
+border:2px solid #4CAF50;
+">
+<textarea
+id="changeBio"
+placeholder="Write your bio"
+style="
+width:100%;
+height:80px;
+padding:15px;
+margin-top:15px;
+border-radius:15px;
+border:2px solid #4CAF50;
+"></textarea>
+
+<button
+onclick="saveProfile()"
+style="
+width:100%;
+padding:16px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:#4CAF50;
+color:white;
+margin-top:20px;
+">
+
+✅ Save Profile
+
+</button>
+
+<button
+onclick="openMorePage()"
+style="
+width:100%;
+padding:18px;
+font-size:22px;
+border:none;
+border-radius:15px;
+background:#1b5e20;
+color:white;
+margin-top:20px;
+">
+
+📄 More
+
+</button>
+
+<button
+onclick="copyInviteLink()"
+style="
+width:100%;
+padding:16px;
+font-size:20px;
+border:none;
+border-radius:15px;
+background:#2196F3;
+color:white;
+margin-top:20px;
+">
+
+📨 Invite Friends
+
+</button>
+
+<button
+class="logout-btn"
+onclick="logoutUser()"
+style="
+width:100%;
+padding:18px;
+font-size:22px;
+border:none;
+border-radius:15px;
+background:red;
+color:white;
+margin-top:20px;
+">
+
+🚪 Logout
+
+</button>
+
+<!-- ABOUT US -->
+
+<div style="
+padding:20px;
+background:#f5f5f5;
+margin-top:20px;
+border-radius:15px;
+">
+
+<h2>About Us</h2>
+
+<p style="margin-top:10px; line-height:1.6;">
+
+Welcome to Social Chat App.  
+Yaha users photos upload kar sakte hain, chat kar sakte hain, comments aur likes kar sakte hain.
+
+</p>
+
+</div>
+<!-- OPEN PHOTO -->
+<div id="imageViewer" onclick="closeImage()">
+    <span id="closeImageBtn">&times;</span>
+    <img id="fullImage">
+</div>
+
+<!-- PRIVACY POLICY -->
+
+<div style="
+padding:20px;
+background:#f5f5f5;
+margin-top:20px;
+border-radius:15px;
+">
+
+<h2>Privacy Policy</h2>
+
+<p style="margin-top:10px; line-height:1.6;">
+
+We collect user email only for login and app functionality.  
+We do not sell user data.
+
+</p>
+
+</div>
+
+<button
+onclick="closeMenu()"
+style="
+width:100%;
+padding:16px;
+font-size:18px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+margin-top:15px;
+">
+</button>
+
+
+
+<button
+onclick="closeMenu()"
+style="
+width:100%;
+padding:16px;
+font-size:18px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+margin-top:15px;
+">
+
+❌ Close
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+const client = supabase.createClient(
+"https://lstrxjaxjbcpywqavyxq.supabase.co",
+"sb_publishable_oJ515bED13np9woRQ9_7wQ_8N-YtCDl"
+);
+
+let selectedFile = null;
+let currentChatUser = "";
+let viewedProfileEmail = "";
+function encryptMessage(text){
+
+return btoa(text);
+
+}
+
+function decryptMessage(text){
+
+    try{
+        return atob(text);
+    }catch(e){
+        return text;
+    }
+
+}
+const adminEmail = "neksingh3366@gmail.com";
+function checkLoginRequired(){
+
+let email = localStorage.getItem("userEmail");
+
+if(!email){
+
+alert("⚠ Please Login First");
+
+document.getElementById("login").style.display = "flex";
+
+return false;
+}
+
+return true;
+
+}
+
+
+
+</script>
+<script>
+
+// ================= IMAGE =================
+
+function chooseImage(){
+
+document.getElementById("fileInput").click();
+
+}
+
+document.getElementById("fileInput")
+.addEventListener("change",function(e){
+
+selectedFile = e.target.files[0];
+
+});
+
+
+
+// ================= AUTO LOGIN =================
+
+window.onload = async function(){
+    const params =
+new URLSearchParams(window.location.search);
+
+const ref =
+params.get("ref");
+
+if(ref){
+
+localStorage.setItem(
+"inviteRef",
+ref
+);
+
+}
+
+let name =
+localStorage.getItem("name");
+
+if(name){
+    const email = localStorage.getItem("userEmail");
+    if (email) {
+    await client
+        .from("user_activity")
+        .upsert({
+            last_seen: new Date().toISOString()
+        })
+        .eq("email", email);
+}
+
+document.getElementById("login")
+.style.display = "none";
+
+const topName = document.getElementById("topName");
+
+if (topName) {
+    topName.textContent = name;
+}
+
+loadPosts();
+loadMyPosts();
+loadDashboard();
+loadNotifications();
+checkBlueTickExpiry();
+
+
+loadPosts();
+updateOnlineStatus();
+
+setInterval(updateOnlineStatus, 20000);
+}
+
+let savedImage =
+localStorage.getItem("profileImage");
+
+if(savedImage){
+
+document.getElementById("profilePreview")
+.src = savedImage;
+
+}
+let coverImage =
+localStorage.getItem("coverImage");
+
+if(
+coverImage &&
+document.getElementById("profileCover")
+){
+
+document.getElementById("profileCover")
+.style.backgroundImage =
+`url('${coverImage}')`;
+
+}
+loadMyStoryProfile();
+
+
+const sharedProfile = params.get("profile");
+
+if(sharedProfile){
+
+    setTimeout(() => {
+
+        openUserProfile(sharedProfile);
+
+    }, 800);
+
+}
+startApp();
+
+};
+
+// ================= SAVE POST =================
+
+async function savePost(){
+
+let text =
+document.getElementById("description").value;
+
+
+if(text=="" && !selectedFile){
+
+alert("Write something");
+
+return;
+
+}
+
+let uploadBtn =
+document.getElementById("postUploadBtn");
+
+uploadBtn.disabled = true;
+uploadBtn.innerHTML = "Uploading...";
+uploadBtn.style.opacity = "0.6";
+uploadBtn.style.pointerEvents = "none";
+
+let email =
+localStorage.getItem("userEmail");
+
+let name =
+localStorage.getItem("name");
+let imageUrl = "";
+
+if(selectedFile){
+    showUploadPreview(selectedFile);
+let fileName =
+Date.now()+"_"+selectedFile.name;
+
+updateUploadStage("upload");
+const { data, error } =
+await client.storage
+.from("update")
+
+.upload(fileName, selectedFile, {
+upsert:true
+});
+if(error){
+
+alert(error.message);
+console.log(error);
+
+uploadBtn.disabled = false;
+uploadBtn.innerHTML = "Upload";
+uploadBtn.style.opacity = "1";
+uploadBtn.style.pointerEvents = "auto";
+
+return;
+
+}
+const { data:urlData } =
+client.storage
+.from("update")
+.getPublicUrl(fileName);
+
+imageUrl =
+urlData.publicUrl;
+}
+
+let date =
+new Date().toLocaleString();
+updateUploadStage("saving");
+await client
+.from("posts")
+.insert({
+
+name:name,
+email:email,
+image:imageUrl,
+description:text,
+date:date
+
+});
+const { data:followers } =
+await client
+.from("followers")
+.select("*")
+.eq("following_email", email);
+
+for(let f of followers){
+
+await client
+.from("notifications")
+.insert({
+
+user_email: f.follower_email,
+title: "New Upload",
+
+message:
+name + " uploaded a new post"
+
+});
+
+}
+
+alert("Uploaded ✅");
+updateUploadStage("done");
+
+uploadBtn.disabled = false;
+uploadBtn.innerHTML = "Upload";
+uploadBtn.style.opacity = "1";
+uploadBtn.style.pointerEvents = "auto";
+
+document.getElementById("description").value="";
+
+loadPosts();
+loadMyPosts();
+
+}
+
+</script>
+<script>
+
+// ================= LIKE POST =================
+
+async function likePost(postId){
+    
+if(!checkLoginRequired()) return;
+let userEmail =
+localStorage.getItem("userEmail");
+
+const { data:alreadyLiked } =
+await client
+.from("likes")
+.select("*")
+.eq("post_id", postId)
+.eq("user_email", userEmail);
+
+if(alreadyLiked.length > 0){
+
+alert("Already Liked");
+
+return;
+
+}
+
+await client
+.from("likes")
+.insert({
+
+post_id:postId,
+user_email:userEmail
+
+});
+
+loadPosts();
+loadDashboard();
+
+}
+
+// ================= FOLLOW USER =================
+
+async function followUser(email,btn){
+    
+if(!checkLoginRequired()) return;
+let myEmail =
+localStorage.getItem("userEmail");
+
+if(email === myEmail){
+
+alert("Cannot follow yourself");
+
+return;
+
+}
+
+const { data:alreadyFollow } =
+await client
+.from("followers")
+.select("*")
+.eq("follower_email", myEmail)
+.eq("following_email", email);
+
+if(alreadyFollow.length > 0){
+
+btn.innerHTML = "Following";
+
+btn.style.background = "gray";
+
+return;
+
+}
+
+const { data, error } = await client
+.from("followers")
+.insert({
+
+follower_email: myEmail,
+following_email: email
+
+});
+
+console.log(data);
+console.log(error);
+
+if(error){
+
+alert(error.message);
+
+return;
+
+}
+
+btn.innerHTML = "Following";
+btn.style.background = "gray";
+
+btn.innerHTML = "Following";
+btn.style.background = "gray";
+
+alert("Followed ✅");
+
+loadDashboard();
+
+
+}
+
+// ================= COMMENT =================
+
+async function addComment(postId){
+    
+if(!checkLoginRequired()) return;
+let text =
+document.getElementById(`comment-${postId}`).value;
+
+if(text=="") return;
+
+let user =
+localStorage.getItem("name");
+
+await client
+.from("comments")
+.insert({
+
+post_id:postId,
+name:user,
+comment:text
+
+});
+
+document.getElementById(`comment-${postId}`).value="";
+
+loadComments(postId);
+
+loadDashboard();
+
+}
+
+// ================= LOAD COMMENTS =================
+
+async function loadComments(postId){
+
+const { data } =
+await client
+.from("comments")
+.select("*")
+.eq("post_id",postId);
+
+let html = "";
+
+data.forEach(c=>{
+
+html += `
+
+<div class="single-comment">
+
+<b>${c.name}</b><br>
+
+${c.comment}
+
+</div>
+
+`;
+
+});
+
+let el =
+document.getElementById(`comments-${postId}`);
+
+if(el){
+    el.innerHTML = html;
+}
+
+}
+
+// ================= DELETE POST =================
+
+async function deletePost(postId){
+
+await client
+.from("posts")
+.delete()
+.eq("id",postId);
+
+loadPosts();
+loadMyPosts();
+
+}
+
+// ================= LOAD POSTS =================
+
+async function loadPosts(){
+ let isGuest =
+!localStorage.getItem("userEmail");
+const { data } =
+await client
+.from("posts") 
+.select("*")
+.order("id",{ascending:false});
+for(let post of data){
+
+const { data:tickData } =
+await client
+.from("blue_ticks")
+.select("*")
+.eq("email", post.email)
+.maybeSingle();
+
+post.isBlueTick =
+post.email === adminEmail ||
+(
+tickData != null
+);
+
+}
+
+data.sort((a,b)=>{
+
+if(a.isBlueTick && !b.isBlueTick) return -1;
+if(!a.isBlueTick && b.isBlueTick) return 1;
+
+return b.id - a.id;
+
+});
+
+document.getElementById("frontOutput")  
+.innerHTML = "";
+await loadStories();
+for(let post of data){
+   let blueTick = "";
+
+const { data:tickData } =
+await client
+.from("blue_ticks")
+.select("*")
+.eq("email", post.email)
+.single();
+
+if(
+post.email === adminEmail ||
+tickData
+){
+
+blueTick = `
+<span style="
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:22px;
+height:22px;
+background:#0095F6;
+border-radius:50%;
+color:white;
+font-size:13px;
+font-weight:bold;
+margin-left:5px;
+box-shadow:0 0 4px rgba(0,149,246,0.6);
+">
+✓
+</span>
+`;
+
+} 
+
+const { data:likesData } =
+await client
+.from("likes")
+.select("*")
+.eq("post_id",post.id);
+
+let totalLikes =
+likesData.length;
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+let deleteBtn = "";
+
+const { data:followed } =
+await client
+.from("followers")
+.select("*")
+.eq("follower_email", myEmail)
+.eq("following_email", post.email);
+
+let followText = "➕ Follow";
+
+if(followed.length > 0){
+followText = "Following";
+}
+
+if(myEmail == post.email || myEmail == adminEmail){
+
+deleteBtn = `
+
+<button
+class="delete-btn"
+onclick="deletePost(${post.id})">
+
+Delete
+
+</button>
+
+`;
+
+}
+
+let card = `
+
+<div class="post">
+
+<div class="post-top">
+
+<div class="user">
+
+<img src="${post.profile || 'https://cdn-icons-png.flaticon.com/512/149/149071.png'}">
+
+<h3>${post.name} ${blueTick}</h3>
+
+</div>
+
+<button
+class="follow-btn"
+id="follow-${post.email}"
+onclick="followUser('${post.email}',this)">
+
+${post.email == myEmail
+? "You"
+: followText}
+
+</button>
+
+</div>
+
+
+
+${
+post.image &&
+(
+post.image.includes(".mp4") ||
+post.image.includes(".webm") ||
+post.image.includes(".mp4")
+)
+
+? `
+
+<video
+class="post-image"
+controls
+autoplay
+muted
+playsinline>
+
+<source src="${post.image}" type="video/mp4">
+
+</video>
+
+`
+
+:
+
+`
+
+<img
+src="${post.image}"
+class="post-image"
+onclick="openImage('${post.image}')">
+
+`
+
+}
+<p>${post.description}</p>
+
+<div class="date">
+
+📅 ${post.date}
+
+</div>
+
+<div class="actions">
+
+<button
+onclick="likePost(${post.id})"
+style="${isGuest ? 'background:gray;' : ''}">
+❤️ ${totalLikes}
+</button>
+
+${deleteBtn}
+
+</div>
+
+<div class="comment-box">
+
+<input
+type="text"
+id="comment-${post.id}"
+placeholder="Write comment...">
+
+<button onclick="addComment(${post.id})">
+
+Comment
+
+</button>
+
+<div id="comments-${post.id}"></div>
+
+</div>
+
+</div>
+
+`;
+
+document.getElementById("frontOutput")  
+.innerHTML += card;
+
+loadComments(post.id);
+
+}
+
+}
+
+</script>
+<script>
+
+// ================= MY POSTS =================
+
+async function loadMyPosts(){
+
+let email =
+localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("posts")
+.select("*")
+.eq("email",email);
+
+document.getElementById("myPosts")
+.innerHTML = "";
+
+data.forEach(post=>{
+
+document.getElementById("myPosts")
+.innerHTML += `
+
+<div class="post">
+
+${
+post.image &&
+(
+post.image.includes(".mp4") ||
+post.image.includes(".webm") ||
+post.image.includes(".mp4")
+)
+
+? `
+
+<video
+class="post-image"
+controls
+autoplay
+muted
+playsinline>
+
+<source src="${post.image}" type="video/mp4">
+
+</video>
+
+`
+
+:
+
+`
+
+<img
+src="${post.image}"
+class="post-image">
+
+`
+
+}
+
+<p>${post.description}</p>
+
+</div>
+
+`;
+
+});
+
+}
+
+// ================= DASHBOARD =================
+
+async function loadDashboardTick(){
+
+let myEmail = localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("blue_ticks")
+.select("*")
+.eq("email", myEmail)
+.maybeSingle();
+
+let name = localStorage.getItem("name");
+
+if(data){
+
+document.getElementById("profilePageName").innerHTML =
+`${name}
+<span style="
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:22px;
+height:22px;
+background:#0095F6;
+border-radius:50%;
+color:white;
+font-size:13px;
+font-weight:bold;
+margin-left:5px;
+">✓</span>`;
+
+}else{
+
+document.getElementById("profilePageName").innerHTML = name;
+
+}
+
+}
+    
+        async function loadDashboard(){
+
+let email =
+localStorage.getItem("userEmail");
+
+const { data:postsCount } =
+await client
+.from("posts")
+.select("*")
+.eq("email", email);
+
+document.getElementById("postCount").innerHTML =
+postsCount.length;
+
+const { data:followersCount } =
+await client
+.from("followers")
+.select("*")
+.eq("following_email", email);
+
+document.getElementById("profileFollowers").innerHTML =
+followersCount.length;
+
+const { data:followingCount } =
+await client
+.from("followers")
+.select("*")
+.eq("follower_email", email);
+
+document.getElementById("followingCount").innerHTML =
+followingCount.length;
+
+const { data:invites } =
+await client
+.from("invites")
+.select("*")
+.eq("inviter_email", email);
+
+
+
+const { data:followers } =
+await client
+.from("followers")
+.select("*")
+.eq("following_email", email);
+
+
+
+const { data:posts } =
+await client
+.from("posts")
+.select("*")
+.eq("email", email);
+
+let totalLikes = 0;
+
+let html = "";
+
+for(let post of posts){
+
+const { data:likes } =
+await client
+.from("likes")
+.select("*")
+.eq("post_id", post.id);
+
+totalLikes += likes.length;
+
+const { data:comments } =
+await client
+.from("comments")
+.select("*")
+.eq("post_id", post.id);
+
+comments.forEach(c=>{
+
+html += `
+
+<div class="single-comment">
+
+<b>${c.name}</b><br>
+
+${c.comment}
+
+</div>
+
+`;
+
+});
+
+}
+document.getElementById("allComments")
+.innerHTML = html;
+let grid = "";
+
+posts.forEach(post=>{
+
+if(post.image){
+
+grid += `
+<img src="${post.image}">
+`;
+
+}
+
+});
+
+document.getElementById("profileGrid2").innerHTML = grid
+checkBlueTickReward();
+
+}
+
+// ================= CHAT USERS =================
+
+async function loadChatUsers(){
+
+const { data } =
+await client
+.from("followers")
+.select("*");
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+let html = "";
+let addedUsers = [];
+
+for(let user of data){
+
+if(user.follower_email == myEmail){
+
+if(addedUsers.includes(user.following_email)){
+continue;
+}
+
+addedUsers.push(user.following_email);
+
+const { data:userPost } =
+await client
+.from("posts")
+.select("*")
+.eq("email", user.following_email)
+.limit(1);
+
+let showName =
+user.following_email;
+const { data:userStatus } =
+await client
+.from("users")
+.select("online")
+.eq("email", user.following_email)
+.single();
+
+let status =
+userStatus?.online
+? "🟢 Online"
+: "⚫ Offline";
+
+if(userPost.length > 0){
+showName = userPost[0].name;
+}
+
+html += `
+<div
+onclick="openChat('${user.following_email}','${showName}')"
+style="
+display:flex;
+align-items:center;
+padding:15px;
+border-bottom:1px solid #ddd;
+cursor:pointer;
+">
+<img
+src="${userPost.length > 0 ? (userPost[0].profile || 'https://cdn-icons-png.flaticon.com/512/149/149071.png') : 'https://cdn-icons-png.flaticon.com/512/149/149071.png'}"
+style="
+width:55px;
+height:55px;
+border-radius:50%;
+margin-right:12px;
+">
+
+<div>
+<h3>${showName}</h3>
+<p style="color:gray;">
+${status}
+</p>
+</div>
+</div>
+`;
+
+}
+
+}
+
+document.getElementById("chatUserName").innerHTML = `
+<div style="
+display:flex;
+align-items:center;
+justify-content:space-between;
+width:100%;
+">
+    <span>${name}</span>
+
+    <div>
+        <button
+        onclick="startCall(currentChatUser,'audio')"
+        style="
+        border:none;
+        background:none;
+        font-size:24px;
+        cursor:pointer;
+        margin-right:8px;
+        ">
+        📞
+        </button>
+
+        <button
+        onclick="startCall(currentChatUser,'video')"
+        style="
+        border:none;
+        background:none;
+        font-size:24px;
+        cursor:pointer;
+        ">
+        📹
+        </button>
+    </div>
+</div>
+`;
+
+document.getElementById("chatUsers")
+.innerHTML = html;
+
+}
+
+</script>
+<script>
+
+
+// ================= REALTIME CHAT =================
+
+client
+.channel("chat-room")
+.on(
+"postgres_changes",
+{
+event:"INSERT",
+schema:"public",
+table:"messages"
+},
+(payload)=>{
+
+if(currentChatUser!=""){
+
+loadMessages();
+
+}
+
+}
+)
+.subscribe();
+client
+.channel("notification-room")
+.on(
+"postgres_changes",
+{
+event:"INSERT",
+schema:"public",
+table:"notifications"
+},
+(payload)=>{
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+if(
+payload.new.user_email === myEmail
+){
+
+loadNotifications();
+
+document.getElementById("notiCount")
+.innerHTML =
+parseInt(
+document.getElementById("notiCount")
+.innerHTML || 0
+) + 1;
+
+}
+
+}
+)
+.subscribe();
+client
+.channel("user-status-live")
+.on(
+"postgres_changes",
+{
+event:"UPDATE",
+schema:"public",
+table:"users"
+},
+async (payload)=>{
+
+    if(payload.new.email !== currentChatUser) return;
+
+    document.getElementById("ngStatus").innerHTML =
+    payload.new.online
+    ? "🟢 Online"
+    : "⚫ Offline";
+
+    loadChatUsers();
+
+})
+.subscribe();
+
+client
+.channel("users-online")
+.on(
+"postgres_changes",
+{
+event: "UPDATE",
+schema: "public",
+table: "users"
+},
+(payload) => {
+    console.log("User status changed:", payload);
+    loadChatUsers();
+})
+.subscribe();
+// ================= PAGE FUNCTIONS =================
+
+function openCreatePage(){
+    if(!checkLoginRequired()) return;
+    closeSearchPage();
+    stopAllReels();
+    document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+document.body.classList.remove("reels-mode");
+
+document.getElementById("homePage")
+.classList.remove("active");
+
+document.getElementById("myPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.remove("active");
+
+document.getElementById("createPage")
+.classList.add("active");
+document.getElementById("notificationPage")
+.classList.remove("active");
+
+}
+function openPostPage(){
+    
+
+let fileInput =
+document.getElementById("fileInput");
+
+fileInput.accept = "image/*";
+
+selectedFile = null;
+
+fileInput.onchange = function(e){
+
+selectedFile = e.target.files[0];
+
+if(!selectedFile) return;
+
+let img =
+document.getElementById("postPreview");
+
+img.src =
+URL.createObjectURL(selectedFile);
+
+img.style.display = "block";
+
+document.getElementById("createPage")
+.classList.add("active");
+document.getElementById("postPreviewPage")
+.style.display = "block";
+document.getElementById("reelUploadPage")
+.style.display = "none";
+
+};
+
+fileInput.click();
+
+}
+function cancelPostPreview(){
+
+selectedFile = null;
+
+document.getElementById("postPreview")
+.src = "";
+
+document.getElementById("postPreview")
+.style.display = "none";
+
+document.getElementById("postDescription")
+.value = "";
+
+document.getElementById("postPreviewPage")
+.style.display = "none";
+
+}
+async function savePostFromPreview(){
+
+document.getElementById("description")
+.value =
+document.getElementById("postDescription")
+.value;
+
+await savePost();
+
+cancelPostPreview();
+
+}
+
+function openTextPage(){
+
+document.getElementById("createPage")
+.classList.remove("active");
+
+document.getElementById("homePage")
+.classList.add("active");
+
+selectedFile = null;
+
+document.getElementById("description")
+.focus();
+
+}
+
+
+function showHome(){
+    closeSearchPage();
+    
+   stopAllReels();
+   document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+document.body.classList.remove("reels-mode");
+   
+document.getElementById("latestText")
+.style.display = "block";   
+   
+document.getElementById("postUploadPage").style.display = "none";
+
+document.querySelector(".header")
+.style.display = "flex"; 
+document.getElementById("createPage")
+.classList.remove("active");
+document.getElementById("homePage")
+.classList.add("active");
+
+document.getElementById("myPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.remove("active");
+loadPosts();
+document.getElementById("notificationPage")
+.classList.remove("active");
+
+}
+
+function showMyPosts(){
+    if(!checkLoginRequired()) return;
+    stopAllReels();
+   document.getElementById("invitedPeoplePage")
+.classList.remove("active"); 
+document.body.classList.remove("reels-mode");
+
+document.getElementById("homePage")
+.classList.remove("active");
+
+document.getElementById("myPage")
+.classList.add("active");
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.remove("active");
+
+loadMyPosts();
+
+}
+
+
+function openDashboardPage(){
+    if(!checkLoginRequired()) return;
+
+    stopAllReels();
+    document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+    document.body.classList.remove("reels-mode");
+
+    document.getElementById("homePage")
+    .classList.remove("active");
+
+    document.getElementById("myPage")
+    .classList.remove("active");
+
+    document.getElementById("dashboardPage")
+    .classList.add("active");
+
+    document.getElementById("commentsPage")
+    .classList.remove("active");
+
+    document.getElementById("chatPage")
+    .classList.remove("active");
+
+    document.getElementById("chatWindow")
+    .classList.remove("active");
+
+    document.getElementById("createPage")
+    .classList.remove("active");
+
+    document.getElementById("notificationPage")
+    .classList.remove("active");
+    document.getElementById("profilePageName")
+.innerHTML =
+localStorage.getItem("name");
+
+
+document.getElementById("profilePageUsername")
+.innerHTML =
+"@" +
+localStorage.getItem("name")
+.toLowerCase()
+.replaceAll(" ","");
+
+
+let img =
+localStorage.getItem("profileImage");
+
+if(img){
+
+document.getElementById("profilePagePic")
+.src = img;
+
+}
+
+    loadDashboard();
+    loadDashboardTick();
+    loadUserBio();
+
+
+}
+function openCommentsPage(){
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.add("active");
+
+}
+
+function backDashboard(){
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.add("active");
+
+}
+
+</script>
+<!-- MORE PAGE -->
+
+<div
+id="morePage"
+style="
+position:fixed;
+top:0;
+left:100vw;
+width:100vw;
+height:100vh;
+background:white;
+z-index:99999;
+transition:0.4s;
+overflow-y:auto;
+padding:20px;
+">
+
+<h1 style="text-align:center;">
+📄 More
+</h1>
+
+<!-- ABOUT US -->
+
+<div style="
+padding:20px;
+background:#f5f5f5;
+margin-top:20px;
+border-radius:15px;
+">
+
+<h2>About Us</h2>
+
+<p style="
+margin-top:10px;
+line-height:1.7;
+">
+
+Welcome to Social Chat App.
+
+Users can uploadupload photos, reels,
+chat with friends, like posts
+and comment easily.
+
+</p>
+
+</div>
+
+<!-- PRIVACY POLICY -->
+
+<div style="
+padding:20px;
+background:#f5f5f5;
+margin-top:20px;
+border-radius:15px;
+">
+
+<h2>Privacy Policy</h2>
+
+<p style="
+margin-top:10px;
+line-height:1.7;
+">
+
+We only use email for login
+and app functionality.
+
+We do not sell user data.
+
+</p>
+
+</div>
+
+<!-- CONTACT -->
+
+<div style="
+padding:20px;
+background:#f5f5f5;
+margin-top:20px;
+border-radius:15px;
+">
+
+<h2>Contact Us</h2>
+
+<p style="
+margin-top:10px;
+line-height:1.7;
+">
+
+Email:
+neksingh3366@gmail.com
+
+</p>
+
+</div>
+
+<button
+onclick="closeMorePage()"
+style="
+width:100%;
+padding:16px;
+font-size:18px;
+border:none;
+border-radius:15px;
+background:black;
+color:white;
+margin-top:25px;
+">
+
+⬅ Back
+
+</button>
+
+</div>
+<script>
+
+// ================= MENU =================
+async function LoadLoadBlueTickProfile(){
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("blue_ticks")
+.select("email")
+.eq("email", myEmail)
+.maybeSingle();
+
+if(data){
+
+document.getElementById("profileBlueTick").innerHTML = `
+<span style="
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:22px;
+height:22px;
+background:#0095F6;
+border-radius:50%;
+color:white;
+font-size:13px;
+font-weight:bold;
+margin-left:5px;
+box-shadow:0 0 4px rgba(0,149,246,.6);
+">✓</span>
+`;
+
+}else{
+
+document.getElementById("profileBlueTick").innerHTML = "";
+
+}
+
+}
+    
+        function openMenu(){
+
+document.getElementById("menuPage")
+.style.right = "0";
+
+document.getElementById("menuUserName")
+.innerHTML =
+"Name: " + localStorage.getItem("name");
+
+document.getElementById("menuUserEmail")
+.innerHTML =
+"Email: " + localStorage.getItem("userEmail");
+let savedImage =
+localStorage.getItem("profileImage");
+
+if(savedImage){
+
+document.getElementById("profilePreview")
+.src = savedImage;
+
+}
+const storyImg = document.getElementById("myStoryProfile");
+
+if (storyImg && savedImage) {
+    storyImg.src = savedImage;
+}
+LoadLoadBlueTickProfile(); 
+;
+
+}
+
+function closeMenu(){
+
+document.getElementById("menuPage")
+.style.right = "-100%";
+
+}
+
+
+
+// ================= SAVE PROFILE =================
+
+async function saveProfile(){
+
+let newName =
+document.getElementById("changeName").value;
+let newBio =
+document.getElementById("changeBio").value;
+
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+
+
+const adminEmails = [
+"neksingh3366@gmail.com"
+];
+
+if(newName==""){
+
+alert("Enter Name");
+
+return;
+
+
+loadUserBio();
+}
+
+
+
+// EXACT SAME NAME CHECK
+
+const { data:allPosts } =
+await client
+.from("user_profiles")
+.select("name");
+
+let currentName =
+localStorage.getItem("name");
+
+let sameName =
+allPosts.find(u =>
+u.name.trim().toLowerCase() ===
+newName.trim().toLowerCase()
+);
+
+if(
+sameName &&
+currentName.trim().toLowerCase() !==
+newName.trim().toLowerCase()
+){
+
+alert("This name is already taken");
+
+return;
+
+}
+
+// 24 HOUR LIMIT
+
+if(!adminEmails.includes(myEmail)){
+
+let lastChange =
+localStorage.getItem("lastNameChange");
+
+if(lastChange){
+
+let now = Date.now();
+
+let oneDay =
+24 * 60 * 60 * 1000;
+
+if(now - parseInt(lastChange)
+< oneDay){
+
+alert(
+"Name can change only once in 24 hours"
+);
+
+return;
+
+}
+
+}
+
+localStorage.setItem(
+"lastNameChange",
+Date.now()
+);
+
+}
+
+// SAVE NAME
+
+localStorage.setItem("name",newName);
+localStorage.setItem("bio", newBio);
+await client
+.from("posts")
+.update({
+    name: newName
+})
+.eq("email", myEmail);
+
+await client
+.from("user_profiles")
+.upsert({
+    email: myEmail,
+    name: newName,
+    bio: newBio
+}, {
+    onConflict: "email"
+});
+
+const topName = document.getElementById("topName");
+
+if (topName) {
+    topName.textContent = newName;
+}
+
+document.getElementById("menuUserName")
+.innerHTML =
+"Name: " + newName;
+
+alert("Profile Saved ✅");
+
+}
+
+// ================= LOGOUT =================
+function copyInviteLink(){
+
+let email =
+localStorage.getItem("userEmail");
+
+let link =
+"https://socialchat-3366.netlify.app/?ref=" +
+encodeURIComponent(email);
+
+navigator.clipboard.writeText(link);
+
+alert("Invite Link Copied ✅");
+
+}
+
+function skipLogin(){
+
+document.getElementById("login").style.display = "none";
+
+loadPosts();
+
+}
+    function logoutUser(){
+    
+    let email = localStorage.getItem("userEmail");
+
+client
+.from("user_profiles")
+.update({
+online:false,
+last_seen:new Date().toISOString()
+})
+.eq("email",email);
+
+localStorage.clear();
+
+location.reload();
+
+}
+
+function openMorePage(){
+
+document.getElementById("morePage")
+.style.left = "0vw";
+
+}
+
+function closeMorePage(){
+
+document.getElementById("morePage")
+.style.left = "100vw";
+
+}
+
+function backToUsers(){
+
+document.getElementById("chatWindow")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.add("active");
+
+}
+function openNotifications(){
+
+stopAllReels();
+document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+
+document.body.classList.remove("reels-mode");
+
+document.getElementById("homePage")
+.classList.remove("active");
+
+document.getElementById("myPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.remove("active");
+
+document.getElementById("chatWindow")
+.classList.remove("active");
+
+document.getElementById("createPage")
+.classList.remove("active");
+
+document.getElementById("notificationPage")
+.classList.add("active");
+
+loadNotifications();
+
+}
+async function loadNotifications(){
+
+let email =
+localStorage.getItem("userEmail");
+
+const { data, error } =
+await client
+.from("notifications")
+.select("*")
+.eq("user_email", email)
+.order("id",{ascending:false});
+
+if(error){
+
+console.log(error);
+return;
+
+}
+
+let html = "";
+
+data.forEach(n=>{
+
+html += `
+
+<div
+onclick="${
+n.title === 'Blue Tick Reward'
+? 'claimBlueTick()'
+: ''
+}"
+style="
+padding:15px;
+border-bottom:1px solid #ddd;
+background:white;
+cursor:pointer;
+">
+
+<b>${n.title}</b>
+
+<br><br>
+
+${n.message}
+
+</div>
+
+`;
+
+});
+
+document.getElementById("notificationList")
+.innerHTML = html;
+
+document.getElementById("notiCount")
+.innerHTML =
+data.filter(n => !n.is_read).length;
+
+}
+function openSearchPage(){
+
+stopAllReels();
+
+document.getElementById("userProfilePage")
+.classList.remove("active");
+
+document.getElementById("searchPage").style.display = "block";
+
+document.body.classList.remove("reels-mode");
+
+document.getElementById("homePage")
+.classList.remove("active");
+
+document.getElementById("myPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("chatPage")
+.classList.remove("active");
+
+document.getElementById("chatWindow")
+.classList.remove("active");
+
+document.getElementById("createPage")
+.classList.remove("active");
+
+document.getElementById("notificationPage")
+.classList.remove("active");
+
+document.getElementById("searchPage")
+.classList.add("active");
+
+document.querySelector(".content").scrollTop = 0;
+window.scrollTo(0,0);
+
+}
+
+
+
+function backDashboardFromInvites(){
+
+document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.add("active");
+
+}
+async function loadInvitedPeople(){
+
+let email =
+localStorage.getItem("userEmail");
+
+const { data, error } =
+await client
+.from("invites")
+.select("*")
+.eq("inviter_email", email);
+
+if(error){
+console.log(error);
+return;
+}
+
+let html = "";
+
+data.forEach(user=>{
+
+html += `
+
+<div style="
+padding:15px;
+margin-top:10px;
+background:#f5f5f5;
+border-radius:12px;
+">
+
+👤 ${user.invited_email}
+
+</div>
+
+`;
+
+});
+
+document.getElementById("invitedPeopleList")
+.innerHTML = html;
+
+}
+async function openInvitedPeoplePage(){
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("invitedPeoplePage")
+.classList.add("active");
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("invites")
+.select("*")
+.eq("inviter_email", myEmail);
+
+let html = "";
+
+for(let user of data){
+
+html += `
+<div class="single-comment">
+
+👤 ${user.invited_name || "Unknown User"}
+
+<br>
+
+📧 ${user.invited_email}
+
+</div>
+`;
+
+}
+
+document.getElementById("invitedPeopleList")
+.innerHTML = html || "No invited users";
+
+}
+
+function backDashboard(){
+
+document.getElementById("invitedPeoplePage")
+.classList.remove("active");
+
+document.getElementById("commentsPage")
+.classList.remove("active");
+
+document.getElementById("dashboardPage")
+.classList.add("active");
+
+}
+async function checkBlueTickReward(){
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+const { data:invites } =
+await client
+.from("invites")
+.select("*")
+.eq("inviter_email", myEmail);
+
+let count = invites.length;
+
+if(count >= 5){
+    const { data:already } =
+await client
+.from("notifications")
+.select("*")
+.eq("user_email", myEmail)
+.eq("title", "Blue Tick Reward");
+
+if(!already || already.length === 0){
+
+await client
+.from("notifications")
+.insert({
+
+user_email: myEmail,
+
+title: "Blue Tick Reward",
+
+message:
+"🎉 You unlocked 28 Days Blue Tick. Tap notification to claim."
+
+});
+
+}
+
+}
+
+else if(count >= 1){
+
+const { data:already } =
+await client
+.from("notifications")
+.select("*")
+.eq("user_email", myEmail)
+.eq("title", "Blue Tick Reward");
+
+if(!already || already.length === 0){
+
+await client
+.from("notifications")
+.insert({
+
+user_email: myEmail,
+
+title: "Blue Tick Reward",
+
+message:
+"🎉 You unlocked 1 Day Blue Tick. Tap notification to claim."
+
+});
+
+}
+
+}
+}
+async function checkBlueTickExpiry(){
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+if(!myEmail) return;
+
+const { data } =
+await client
+.from("blue_ticks")
+.select("*")
+.eq("email", myEmail)
+.single();
+
+if(
+data &&
+new Date(data.expires_at) < new Date()
+){
+
+await client
+.from("blue_ticks")
+.delete()
+.eq("email", myEmail);
+
+await client
+.from("invites")
+.delete()
+.eq("inviter_email", myEmail);
+
+await client
+.from("notifications")
+.insert({
+
+user_email: myEmail,
+
+title: "Blue Tick Expired",
+
+message:
+"Your Blue Tick expired. Invite count has been reset."
+
+});
+
+loadNotifications();
+
+}
+
+}
+    
+async function claimBlueTick(){
+
+    let myEmail =
+    localStorage.getItem("userEmail");
+
+    const { data:alreadyTick } =
+    await client
+    .from("blue_ticks")
+    .select("*")
+    .eq("email", myEmail)
+    .single();
+if(
+alreadyTick &&
+new Date(alreadyTick.expires_at) > new Date()
+){
+
+alert("You already have Blue Tick");
+return;
+
+}
+
+const { data:invites } =
+await client
+.from("invites")
+.select("*")
+.eq("inviter_email", myEmail);
+
+let days = 0;
+
+if(invites.length >= 5){
+
+days = 28;
+
+}else if(invites.length >= 1){
+
+days = 1;
+
+}else{
+
+alert("Not enough invites");
+return;
+
+}
+
+let expires =
+new Date();
+
+expires.setDate(
+expires.getDate() + days
+);
+
+await client
+.from("blue_ticks")
+.upsert({
+    email: myEmail,
+    expires_at: expires.toISOString()
+});
+
+await client
+.from("notifications")
+.delete()
+.eq("user_email", myEmail)
+.eq("title", "Blue Tick Reward");
+
+
+alert("Blue Tick Claimed ✅");
+
+loadPosts();
+LoadLoadBlueTickProfile();
+loadDashboardTick();
+
+}
+async function openFollowersPage(){
+    
+document.querySelector("#followersPage h2").innerHTML =
+"👥 Followers";
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("followersPage")
+.classList.add("active");
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("followers")
+.select("*")
+.eq("following_email", myEmail);
+
+let html = "";
+
+for(let user of data){
+
+const { data:post } =
+await client
+.from("posts")
+.select("*")
+.eq("email", user.follower_email)
+.limit(1)
+.single();
+
+html += `
+
+<div style="
+display:flex;
+align-items:center;
+gap:12px;
+padding:12px;
+border-bottom:1px solid #eee;
+">
+
+<img
+src="${
+post?.profile ||
+'https://cdn-icons-png.flaticon.com/512/149/149071.png'
+}"
+style="
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+">
+
+<div>
+
+<h3>
+${post?.name || "User"}
+</h3>
+
+
+
+</div>
+
+</div>
+
+`;
+
+}
+
+document.getElementById("followersList")
+.innerHTML =
+html || "No Followers";
+
+}
+
+async function openFollowingPage(){
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("followersPage")
+.classList.add("active");
+
+document.querySelector("#followersPage h2")
+.innerHTML = "👥 Following";
+
+let myEmail =
+localStorage.getItem("userEmail");
+
+const { data } =
+await client
+.from("followers")
+.select("*")
+.eq("follower_email", myEmail);
+
+let html = "";
+
+for(let user of data){
+
+const { data:post } =
+await client
+.from("posts")
+.select("*")
+.eq("email", user.following_email)
+.limit(1)
+.single();
+
+html += `
+
+<div style="
+display:flex;
+align-items:center;
+gap:12px;
+padding:12px;
+border-bottom:1px solid #eee;
+">
+
+<img
+src="${
+post?.profile ||
+'https://cdn-icons-png.flaticon.com/512/149/149071.png'
+}"
+style="
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+">
+
+<div>
+
+<h3>
+${post?.name || "User"}
+</h3>
+
+
+
+</div>
+
+</div>
+
+`;
+
+}
+
+document.getElementById("followersList")
+.innerHTML =
+html || "No Following Users";
+
+}
+async function searchUsers(){
+
+let text =
+document.getElementById("searchUser")
+.value
+.toLowerCase()
+.trim();
+
+if(text === ""){
+
+document.getElementById("searchResults")
+.innerHTML = "";
+
+return;
+
+}
+
+const { data } =
+await client
+.from("posts")
+.select("*");
+
+let html = "";
+
+let added = [];
+
+for(let user of data){
+
+if(
+user.name &&
+user.name.toLowerCase().includes(text)
+){
+
+if(added.includes(user.email)){
+continue;
+}
+
+added.push(user.email);
+
+html += `
+
+<div
+onclick="openUserProfile('${user.email}')"
+style="
+display:flex;
+align-items:center;
+gap:12px;
+padding:12px;
+border-bottom:1px solid #eee;
+cursor:pointer;
+">
+
+<img
+src="${
+user.profile ||
+'https://cdn-icons-png.flaticon.com/512/149/149071.png'
+}"
+style="
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+">
+
+<div>
+
+<h3>${user.name}</h3>
+
+</div>
+
+</div>
+
+`;
+
+}
+
+}
+
+document.getElementById("searchResults")
+.innerHTML =
+html || "<p style='padding:15px;'>No users found</p>";
+
+}
+
+async function openUserProfile(email){
+    viewedProfileEmail = email;
+    document.querySelector(".content").scrollTop = 0;
+    
+    document.getElementById("searchUser").value = "";
+document.getElementById("searchResults").innerHTML = "";
+
+    document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("searchPage")
+.classList.remove("active");
+
+document.getElementById("searchPage").style.display = "none";
+
+document.getElementById("dashboardPage")
+.classList.remove("active");
+
+document.getElementById("userProfilePage")
+.classList.add("active");
+
+const { data:posts } =
+await client
+.from("posts")
+.select("*")
+.eq("email", email)
+.order("id",{ascending:false});
+
+if(!posts || posts.length === 0){
+return;
+}
+
+let user = posts[0];
+
+document.getElementById("viewProfilePic").src =
+user.profile ||
+"https://cdn-icons-png.flaticon.com/512/149/149071.png";
+
+document.getElementById("viewProfileName").innerHTML =
+user.name;
+
+document.getElementById("viewProfileEmail").innerHTML =
+"@" + user.name.toLowerCase().replaceAll(" ", "");
+let myEmail = localStorage.getItem("userEmail");
+
+if (myEmail === viewedProfileEmail) {
+
+    document.getElementById("profileFollowBtn").style.display = "none";
+
+} else {
+
+    document.getElementById("profileFollowBtn").style.display = "block";
+
+    const { data } = await client
+        .from("followers")
+        .select("*")
+        .eq("follower_email", myEmail)
+        .eq("following_email", viewedProfileEmail);
+
+    if (data.length > 0) {
+
+        document.getElementById("profileFollowBtn").innerHTML = "Following";
+        document.getElementById("profileFollowBtn").style.background = "gray";
+
+    } else {
+
+        document.getElementById("profileFollowBtn").innerHTML = "Follow";
+        document.getElementById("profileFollowBtn").style.background = "#4CAF50";
+
+    }
+
+}
+
+let html = "";
+
+posts.forEach(post=>{
+
+if(post.image){
+
+html += `
+
+<img
+src="${post.image}"
+style="
+width:100%;
+margin-top:10px;
+border-radius:15px;
+">
+
+`;
+
+}
+
+});
+
+document.getElementById("viewProfilePosts")
+.innerHTML = html;
+
+}
+function openMyProfileOptions(){
+
+let option = prompt(
+"1 = View Profile\n2 = Change Profile"
+);
+
+if(option == "1"){
+
+openUserProfile(
+localStorage.getItem("userEmail")
+);
+
+}
+
+if(option == "2"){
+
+openMenu();
+
+}
+
+}
+function closeSearchPage(){
+
+document.getElementById("searchPage")
+.classList.remove("active");
+
+document.getElementById("searchPage")
+.style.display = "none";
+
+document.getElementById("searchUser").value = "";
+
+document.getElementById("searchResults")
+.innerHTML = "";
+
+}
+function startApp() {
+
+    document.getElementById("networkStatus").innerHTML = "Starting...";
+
+    setTimeout(() => {
+
+        document.getElementById("splash").style.opacity = "0";
+
+        setTimeout(() => {
+            document.getElementById("splash").style.display = "none";
+            showHome();
+        }, 500);
+
+    }, 2500);
+
+}
+
+
+window.addEventListener("load", startApp);
+</script>
+<script src="story.js"></script>
+<script src="chat.js"></script>
+<script src="login .js"></script>
+<script src="profile.js"></script>
+<script src="reels.js"></script>
+<script src="search-profile.js"></script>
+<script src="upload-progress.js"></script>
+<script src="image-viewer.js"></script>
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="login.css">
+<link rel="stylesheet" href="chat.css">
+<link rel="stylesheet" href="reels.css">
+<link rel="stylesheet" href="search-profile.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="upload-progress.css">
+<link rel="stylesheet" href="image-viewer.css">
+<script>
+
+</script>
+
+<script>
+(function () {
+    // Android Back: app ke andar pichhli screen restore kare
+    const pageIds = [
+        "homePage", "createPage", "reelUploadPage", "postPreviewPage",
+        "myPage", "dashboardPage", "commentsPage", "followersPage",
+        "invitedPeoplePage", "notificationPage", "searchPage",
+        "userProfilePage", "shareProfilePage", "chatPage", "chatWindow",
+        "reelPage", "postUploadPage"
+    ];
+    const snapshots = [];
+    let restoring = false;
+
+    function captureScreen() {
+        const state = { pages: {}, moreLeft: null, reelsMode: document.body.classList.contains("reels-mode") };
+        pageIds.forEach(id => {
+            const el = document.getElementById(id);
+            if (el) state.pages[id] = {
+                active: el.classList.contains("active"),
+                display: el.style.display
+            };
+        });
+        const more = document.getElementById("morePage");
+        if (more) state.moreLeft = more.style.left;
+        return state;
+    }
+
+    function restoreScreen(state) {
+        if (!state) return;
+        restoring = true;
+        Object.keys(state.pages || {}).forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            el.classList.toggle("active", !!state.pages[id].active);
+            el.style.display = state.pages[id].display || "";
+        });
+        const more = document.getElementById("morePage");
+        if (more && state.moreLeft !== null) more.style.left = state.moreLeft;
+        document.body.classList.toggle("reels-mode", !!state.reelsMode);
+        restoring = false;
+    }
+
+    // Click se pehle current screen save; browser history mein ek step add
+    document.addEventListener("click", function (event) {
+        if (restoring) return;
+        const clickable = event.target.closest("button, [onclick], a, .clickable");
+        if (!clickable) return;
+        // Back/close buttons screen ko pichhe le jaate hain; inhe nayi history entry na banao.
+        const action = (clickable.getAttribute("onclick") || "").toLowerCase();
+        if (/back|close|cancel|hide/.test(action)) return;
+        snapshots.push(captureScreen());
+        history.pushState({ bsCorexScreen: true, depth: snapshots.length }, "", location.href);
+    }, true);
+
+    history.pushState({ bsCorexRoot: true }, "", location.href);
+    window.addEventListener("popstate", function () {
+        const previous = snapshots.pop();
+        if (previous) {
+            restoreScreen(previous);
+        } else {
+            // Root screen par Back app ko band karne ke bajay Home dikhaye
+            const more = document.getElementById("morePage");
+            if (more) more.style.left = "100vw";
+            if (typeof showHome === "function") showHome();
+        }
+        history.pushState({ bsCorexRoot: true }, "", location.href);
+    });
+})();
+</script>

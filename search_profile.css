@@ -1,0 +1,250 @@
+/* ================= SEARCH PROFILE ================= */
+
+#userProfilePage{
+display:none;
+background:#fff;
+min-height:100vh;
+}
+
+#userProfilePage.active{
+display:block;
+}
+
+/* Cover */
+
+.view-cover{
+width:100%;
+height:180px;
+background:linear-gradient(135deg,#0095F6,#4CAF50);
+background-size:cover;
+background-position:center;
+border-radius:0 0 25px 25px;
+}
+
+/* Header */
+
+.view-header{
+text-align:center;
+margin-top:-65px;
+padding:15px;
+}
+
+#viewProfilePic{
+width:120px;
+height:120px;
+border-radius:50%;
+border:5px solid white;
+background:white;
+object-fit:cover;
+box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+#viewProfileName{
+font-size:26px;
+font-weight:bold;
+margin-top:10px;
+}
+
+#viewBlueTick{
+display:inline-flex;
+justify-content:center;
+align-items:center;
+width:22px;
+height:22px;
+background:#0095F6;
+color:white;
+border-radius:50%;
+font-size:13px;
+font-weight:bold;
+margin-left:6px;
+vertical-align:middle;
+}
+
+#viewUsername{
+color:#666;
+font-size:15px;
+margin-top:4px;
+}
+
+#viewBio{
+margin-top:12px;
+font-size:15px;
+line-height:1.5;
+color:#333;
+padding:0 20px;
+}
+
+#viewLocation{
+margin-top:8px;
+font-size:14px;
+color:#777;
+}
+
+/* Stats */
+
+.view-stats{
+display:flex;
+justify-content:center;
+gap:45px;
+margin-top:22px;
+text-align:center;
+}
+
+.view-stats b{
+font-size:20px;
+display:block;
+}
+
+.view-stats span{
+font-size:14px;
+color:#666;
+}
+
+/* Buttons */
+
+.view-buttons{
+display:flex;
+gap:10px;
+padding:18px;
+}
+
+.view-buttons button{
+flex:1;
+padding:13px;
+border:none;
+border-radius:12px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.25s;
+}
+
+#profileFollowBtn{
+background:#4CAF50;
+color:white;
+}
+
+#profileFollowBtn:hover{
+transform:scale(.98);
+}
+
+#shareProfileBtn{
+background:#efefef;
+}
+
+/* Story */
+
+.view-highlights{
+display:flex;
+gap:15px;
+overflow-x:auto;
+padding:15px;
+}
+
+.view-highlight{
+min-width:70px;
+text-align:center;
+}
+
+.view-highlight-circle{
+width:65px;
+height:65px;
+border-radius:50%;
+border:2px solid #ddd;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+margin:auto;
+background:white;
+}
+
+/* Tabs */
+
+.view-tabs{
+display:flex;
+margin-top:10px;
+border-top:1px solid #eee;
+border-bottom:1px solid #eee;
+}
+
+.view-tabs button{
+flex:1;
+padding:14px;
+background:white;
+border:none;
+font-size:22px;
+cursor:pointer;
+}
+
+/* Grid */
+
+#viewProfilePosts{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:2px;
+margin-top:2px;
+}
+
+#viewProfilePosts img,
+#viewProfilePosts video{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+background:#eee;
+}
+
+/* Back */
+
+.view-back{
+margin:15px;
+padding:11px 18px;
+background:black;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* Animation */
+
+#userProfilePage{
+animation:viewProfile .25s ease;
+}
+
+@keyframes viewProfile{
+
+from{
+opacity:0;
+transform:translateX(20px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+/* Responsive */
+
+@media(max-width:450px){
+
+.view-cover{
+height:160px;
+}
+
+#viewProfilePic{
+width:105px;
+height:105px;
+}
+
+.view-stats{
+gap:28px;
+}
+
+#viewProfileName{
+font-size:23px;
+}
+
+}

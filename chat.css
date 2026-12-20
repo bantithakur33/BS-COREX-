@@ -1,0 +1,44 @@
+.chat-box{
+height:300px;
+overflow:auto;
+border:1px solid #ccc;
+padding:10px;
+border-radius:10px;
+background:#f5f5f5;
+margin-top:15px;
+}
+
+.message{
+background:white;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+}
+
+.chat-send{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+.chat-send input{
+flex:1;
+padding:12px;
+border-radius:30px;
+border:1px solid #ccc;
+}
+
+.send-btn{
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:black;
+cursor:pointer;
+}
+
+.send-btn img{
+width:22px;
+height:22px;
+filter:brightness(100);
+}
